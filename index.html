@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Registro oficial para el Foro Digital Creativas 2026.">
+  <title>Foro Digital Creativas 2026</title>
+</head>
+<body>
+<header>
+  <h1>Foro Digital Creativas 2026</h1>
+  <p>Ideas, comunicación, tecnología y emprendimiento para nuevas generaciones.</p>
+  <nav>
+    <a href="#presentacion">Presentación</a> |
+    <a href="#programa">Programa</a> |
+    <a href="#invitadas">Invitadas</a> |
+    <a href="#multimedia">Multimedia</a> |
+    <a href="#inscripcion">Inscripción</a>
+  </nav>
+</header>
+<hr>
+<main>
+<section id="presentacion">
+  <h2>Presentación del foro</h2>
+  <article>
+    <h3>Un espacio para compartir experiencias</h3>
+    <p>Foro Digital Creativas 2026 es una actividad académica orientada a estudiantes que desean conocer cómo se relacionan la tecnología, la comunicación digital, el diseño de contenidos y el emprendimiento.</p>
+    <p>Fecha: 22 de agosto de 2026<br>Horario: 9:00 a 16:30 horas<br>Lugar: Auditorio Universitario de Retalhuleu</p>
+    <figure>
+      <img src="recursos/imagenes/foro-creativas.svg" alt="Ilustración representativa del Foro Digital Creativas 2026" width="620">
+      <figcaption>Imagen oficial del Foro Digital Creativas 2026.</figcaption>
+    </figure>
+  </article>
+</section>
+<hr>
+<section id="programa">
+  <h2>Programa de actividades</h2>
+  <table border="1">
+    <caption>Agenda oficial del foro</caption>
+    <thead><tr><th>Horario</th><th>Tema</th><th>Responsable</th><th>Tipo</th></tr></thead>
+    <tbody>
+      <tr><td>09:00</td><td>Bienvenida y presentación general</td><td>Comité organizador</td><td>Apertura</td></tr>
+      <tr><td>09:30</td><td>Cómo crear una marca personal en internet</td><td>Sofía Castillo</td><td>Conferencia</td></tr>
+      <tr><td>11:00</td><td>Herramientas digitales para estudiantes</td><td>María Fernanda Ruiz</td><td>Demostración</td></tr>
+      <tr><td>13:00</td><td>Emprendimientos apoyados por redes sociales</td><td>Paola Herrera</td><td>Conversatorio</td></tr>
+      <tr><td>14:30</td><td>Creación de contenido responsable</td><td>Daniela López</td><td>Taller</td></tr>
+      <tr><td>16:00</td><td>Conclusiones y entrega de constancias</td><td>Comité organizador</td><td>Cierre</td></tr>
+    </tbody>
+  </table>
+</section>
+<hr>
+<section id="invitadas">
+  <h2>Invitadas especiales</h2>
+  <article>
+    <h3>Participantes</h3>
+    <dl>
+      <dt>Sofía Castillo</dt><dd>Especialista en comunicación digital y marca personal.</dd>
+      <dt>María Fernanda Ruiz</dt><dd>Capacitadora en herramientas tecnológicas para educación.</dd>
+      <dt>Paola Herrera</dt><dd>Emprendedora y asesora de negocios digitales.</dd>
+      <dt>Daniela López</dt><dd>Creadora de contenido educativo y promotora del uso responsable de internet.</dd>
+    </dl>
+  </article>
+  <article>
+    <h3>Actividades</h3>
+    <ul>
+      <li>Charlas sobre comunicación y tecnología.</li>
+      <li>Demostraciones de herramientas digitales.</li>
+      <li>Experiencias de emprendimiento.</li>
+      <li>Espacios de participación.</li>
+      <li>Entrega de constancia.</li>
+    </ul>
+  </article>
+</section>
+<hr>
+<section id="multimedia">
+  <h2>Multimedia del foro</h2>
+  <article>
+    <h3>Mensaje de bienvenida</h3>
+    <audio controls><source src="recursos/audio/bienvenida.mp3" type="audio/mpeg">Su navegador no permite reproducir audio HTML5.</audio>
+  </article>
+  <article>
+    <h3>Presentación promocional</h3>
+    <video controls width="640" poster="recursos/imagenes/foro-creativas.svg"><source src="recursos/video/presentacion-foro.mp4" type="video/mp4">Su navegador no permite reproducir video HTML5.</video>
+  </article>
+</section>
+<hr>
+<section id="inscripcion">
+  <h2>Formulario de inscripción</h2>
+  <form action="#" method="post" enctype="multipart/form-data" autocomplete="on">
+    <input type="hidden" name="evento" value="FORO-CREATIVAS-2026">
+    <fieldset>
+      <legend>Información personal</legend>
+      <p><label for="nombre">Nombre completo:</label><br><input type="text" id="nombre" name="nombre" placeholder="Ingrese nombre y apellidos" minlength="6" maxlength="90" autocomplete="name" autofocus required></p>
+      <p><label for="clave">Contraseña:</label><br><input type="password" id="clave" name="clave" placeholder="Entre 8 y 16 caracteres" minlength="8" maxlength="16" autocomplete="new-password" required></p>
+      <p><label for="correo">Correo:</label><br><input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" autocomplete="email" required></p>
+      <p><label for="telefono">Teléfono:</label><br><input type="tel" id="telefono" name="telefono" placeholder="0000-0000" pattern="[0-9]{4}-[0-9]{4}" autocomplete="tel" required></p>
+      <p><label for="perfil">Perfil o portafolio:</label><br><input type="url" id="perfil" name="perfil" placeholder="https://misitio.com"></p>
+      <p><label for="edad">Edad:</label><br><input type="number" id="edad" name="edad" min="15" max="70" step="1" required></p>
+      <p><label for="codigo">Código de registro:</label><br><input type="text" id="codigo" name="codigo" value="FD-CREATIVAS-2026" readonly></p>
+      <p><label for="sede">Sede:</label><br><input type="text" id="sede" name="sede" value="Retalhuleu" disabled></p>
+    </fieldset>
+    <fieldset>
+      <legend>Fechas y horarios</legend>
+      <p><label for="nacimiento">Fecha de nacimiento:</label><br><input type="date" id="nacimiento" name="nacimiento" min="1956-01-01" max="2011-12-31" required></p>
+      <p><label for="hora">Hora de llegada:</label><br><input type="time" id="hora" name="hora" min="08:00" max="10:00" step="600" required></p>
+      <p><label for="orientacion">Orientación previa:</label><br><input type="datetime-local" id="orientacion" name="orientacion" min="2026-08-10T08:00" max="2026-08-21T18:00"></p>
+      <p><label for="mes">Mes para futuras actividades:</label><br><input type="month" id="mes" name="mes" min="2026-08" max="2027-02"></p>
+      <p><label for="semana">Semana disponible:</label><br><input type="week" id="semana" name="semana" min="2026-W33" max="2026-W45"></p>
+    </fieldset>
+    <fieldset>
+      <legend>Intereses y preferencias</legend>
+      <p><label for="buscar">Buscar tema:</label><br><input type="search" id="buscar" name="buscar" placeholder="Diseño, redes, emprendimiento..."></p>
+      <p><label for="color">Color de credencial:</label><br><input type="color" id="color" name="color" value="#cc3366"></p>
+      <p><label for="nivel">Nivel digital:</label><br><input type="range" id="nivel" name="nivel" min="1" max="10" step="1" value="4"></p>
+      <p>Forma de participación:</p>
+      <input type="radio" id="asistente" name="participacion" value="asistente" checked required><label for="asistente">Asistente</label><br>
+      <input type="radio" id="expositora" name="participacion" value="expositora"><label for="expositora">Expositora</label><br>
+      <input type="radio" id="voluntaria" name="participacion" value="voluntaria"><label for="voluntaria">Voluntaria</label>
+      <p>Áreas de interés:</p>
+      <input type="checkbox" id="comunicacion" name="intereses[]" value="comunicacion" checked><label for="comunicacion">Comunicación digital</label><br>
+      <input type="checkbox" id="emprendimiento" name="intereses[]" value="emprendimiento"><label for="emprendimiento">Emprendimiento</label><br>
+      <input type="checkbox" id="diseno" name="intereses[]" value="diseno"><label for="diseno">Diseño de contenido</label><br>
+      <input type="checkbox" id="educacion" name="intereses[]" value="educacion"><label for="educacion">Tecnología educativa</label>
+      <p><label for="ocupacion">Ocupación:</label><br><select id="ocupacion" name="ocupacion" required><option value="">Seleccione</option><option value="estudiante" selected>Estudiante</option><option value="docente">Docente</option><option value="emprendedora">Emprendedora</option><option value="profesional">Profesional</option></select></p>
+      <p><label for="talleres">Talleres:</label><br><select id="talleres" name="talleres[]" multiple size="4"><option value="marca">Marca personal</option><option value="contenido">Creación de contenido</option><option value="redes">Uso profesional de redes</option><option value="negocios">Negocios digitales</option></select></p>
+      <p><label for="archivos">Adjuntar identificación:</label><br><input type="file" id="archivos" name="archivos[]" accept=".pdf,.jpg,.jpeg,.png" multiple required></p>
+      <p><label for="motivacion">Motivo de participación:</label><br><textarea id="motivacion" name="motivacion" rows="7" cols="55" minlength="15" maxlength="600" placeholder="Cuéntenos por qué desea participar." required></textarea></p>
+      <p><input type="checkbox" id="autorizacion" name="autorizacion" value="si" required><label for="autorizacion">Autorizo el uso de mis datos para la gestión del evento.</label></p>
+    </fieldset>
+    <p><button type="submit">Registrar participación</button> <button type="reset">Restablecer formulario</button></p>
+  </form>
+</section>
+</main>
+<hr>
+<footer>
+  <p>Trabajo académico de Desarrollo Web</p>
+  <p>Darly Analí Mazariegos Ovando - Carnet 2790-23-5255</p>
+  <p>Foro Digital Creativas 2026</p>
+</footer>
+</body>
+</html>
