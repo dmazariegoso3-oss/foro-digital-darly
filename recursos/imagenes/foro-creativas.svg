@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+<rect width="900" height="420" fill="white"/>
+<circle cx="245" cy="210" r="115" fill="#f7d7e5" stroke="black" stroke-width="5"/>
+<circle cx="655" cy="210" r="115" fill="#d9ecff" stroke="black" stroke-width="5"/>
+<path d="M330 210 C390 120,510 120,570 210 C510 300,390 300,330 210Z" fill="#fff1bf" stroke="black" stroke-width="5"/>
+<text x="450" y="195" text-anchor="middle" font-family="Arial" font-size="40" font-weight="bold">FORO DIGITAL</text>
+<text x="450" y="250" text-anchor="middle" font-family="Arial" font-size="42">CREATIVAS 2026</text>
+</svg>
